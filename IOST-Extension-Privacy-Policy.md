@@ -1,4 +1,4 @@
-***Privacy Policy***
+# Privacy Policy
 
 The iWallet (“**We**”; “**us**”; or “**our**”) are committed to
 protecting and respecting your privacy.
@@ -11,14 +11,14 @@ processed by us. Please read the following carefully to understand our
 views and practices regarding your personal data and how we will treat
 it.
 
-**What data do we collect from you?**
+## What data do we collect from you?
 
 If you go to our Site or utilize other services, we may collect and
 process the following personal data about you:
 
 1)  Information you give us
 
-This is information about you that you give us by filling in forms on
+    This is information about you that you give us by filling in forms on
 our Site, filling in forms on the sites of third party vendors
 providing us with a service, or by speaking with us in person,
 corresponding with us by phone, e-mail or otherwise. It includes
@@ -32,7 +32,7 @@ education data, and picture).
 
 2)  Information we collect about you
 
- With regard to each of your visits to our Site we may automatically
+    With regard to each of your visits to our Site we may automatically
  collect the following information:
 
   - technical information, including the Internet protocol (IP) address
@@ -46,7 +46,7 @@ education data, and picture).
 
 3)  Information we receive from other sources
 
-This is information we receive about you if you use any of the other
+    This is information we receive about you if you use any of the other
  websites we operate or the other services we provide or, to the extent
  permitted by law, publicly accessible information about you on e.g.
  business social media. We are working closely with third parties
@@ -55,7 +55,7 @@ This is information we receive about you if you use any of the other
  when we receive information about you from them and the purposes for
  which we intend to use that information.
 
-**Cookies**
+## Cookies
 
 Our Site uses cookies to distinguish you from other users of our Site.
 This helps us to provide you with a good experience when you browse our
@@ -73,7 +73,6 @@ on the following legal bases:
     interests, in particular:
 
 <!-- end list -->
-
   - to notify you about changes to our service;
 
   - to ensure that contents from our Site are presented in the most
@@ -150,14 +149,14 @@ on the following legal bases:
   - In response to requests by government or law enforcement authorities
     conducting an investigation.
 
-**Relying on our legitimate interests**
+## Relying on our legitimate interests
 
 We have carried out balancing tests for all the data processing we carry
 out on the basis of our legitimate interests, which we have described
 above. You can obtain information on any of our balancing tests by
 contacting us using the details set out later in this notice.
 
-**Withdrawing consent or otherwise objecting to direct marketing**
+## Withdrawing consent or otherwise objecting to direct marketing
 
 Wherever we rely on your consent, you will always be able to withdraw
 that consent, although we may have other legal grounds for processing
@@ -173,7 +172,7 @@ we carry out for direct marketing, at any time. You can do this by
 following the instructions in the communication where this is an
 electronic message, or by contacting us using the details set out below.
 
-**Who will we share your data with, where and when?**
+## Who will we share your data with, where and when?
 
 We will share your personal information with:
 
@@ -208,7 +207,7 @@ We will share your personal information with:
   - third party developers for and/or providers of website hosting and
     maintenance.
 
-**We will also disclose your personal information to third parties:**
+## We will also disclose your personal information to third parties:
 
 1)  In the event that we sell or buy any business or assets, in which
     case we will disclose your personal data to the prospective seller
@@ -246,7 +245,7 @@ policies and that we do not accept any responsibility or liability for
 these policies. Please check these policies before you submit any
 personal data to these websites.
 
-**Your rights**
+## Your rights
 
 You have the right to ask us for a copy of your personal data; to
 correct, delete or restrict (stop any active) processing of your
@@ -290,7 +289,7 @@ Services Foundation.
 Your data might be shared with our affiliated companies for other
 legitimate purposes.
 
-**How long will you retain my data?**
+## How long will you retain my data?
 
 Where you are a contributor, customer or a registered user, we will keep
 your information for the duration of any contractual relationship you
@@ -319,7 +318,7 @@ other cases, we may retain data for an appropriate period after any
 relationship with you ends to protect itself from legal claims, or to
 administer its business.
 
-**How you protect my data**
+## How you protect my data
 
 We strive to maintain the highest standards of security and we has put
 in place robust technical and organizational measures for the protection
@@ -337,7 +336,7 @@ enables you to access certain parts of our Site, you are responsible for
 keeping this password confidential. We ask you not to share a password
 with anyone.
 
-**Cookie-Policy**
+## Cookie-Policy
 
 Cookies are small text files that are placed on your computer by the
 websites that you visit. They are widely used in order to make websites
@@ -349,7 +348,7 @@ by deleting them from your ‘browser history’ (cache) when you leave the
 site. See the subsection “How to manage cookies” for further
 information.
 
-**Necessary cookies**
+## Necessary cookies
 
 The law states that we can store cookies on your device if they are
 strictly necessary for the operation of this site. To set all other
@@ -358,7 +357,7 @@ website usable by enabling basic functions like page navigation and
 access to secure areas of the website. The website cannot function
 properly without these cookies.
 
-**How to manage cookies**
+## How to manage cookies
 
 Current versions of web browsers offer enhanced user controls regarding
 the placement and duration of both first and third party cookies. Search
@@ -372,16 +371,15 @@ Site or to correctly access certain parts of it. If you would like more
 information about interest-based advertising, including how to opt-out
 of these cookies, please visit http://youronlinechoices.eu/.
 
-**Changes to our privacy policy**
+## Changes to our privacy policy
 
 Any changes we make to our privacy policy in the future will be posted
 on this page and, where appropriate, notified to you by e-mail. Please
 check back frequently to see any updates or changes to our privacy
 policy.
 
-**Contact**
+## Contact
 
 Questions, comments and requests regarding this privacy policy are
 welcomed and should be addressed to lucusfly260@gmail.com or by writing
 to us.
-``````
