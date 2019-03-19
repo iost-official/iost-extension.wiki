@@ -34,12 +34,12 @@ education data, and picture).
 
     With regard to each of your visits to our Site we may automatically
  collect the following information:
-
-  - technical information, including the Internet protocol (IP) address
+ 
+      - technical information, including the Internet protocol (IP) address
     used to connect your computer to the Internet, browser type and
     version, and versions, operating system and platform; and
 
-  - information about your visit, including the full Uniform Resource
+      - information about your visit, including the full Uniform Resource
     Locators (URL), page response times and download errors.
 
 <!-- end list -->
@@ -72,60 +72,55 @@ on the following legal bases:
 1)  As required by us to conduct our business and pursue our legitimate
     interests, in particular:
 
-<!-- end list -->
-  - to notify you about changes to our service;
+       - to notify you about changes to our service;
 
-  - to ensure that contents from our Site are presented in the most
+     - to ensure that contents from our Site are presented in the most
     effective manner for you and for your computer;
 
-  - to administer our Site and for internal operations, including
+     - to administer our Site and for internal operations, including
     troubleshooting and statistical purposes;
 
-  - to improve our Site to ensure that contents are presented in the
+     - to improve our Site to ensure that contents are presented in the
     most effective manner for you and for your computer;
 
-  - to allow you to participate in interactive features of our service,
+     - to allow you to participate in interactive features of our service,
     when you choose to do so;
 
-  - as part of our efforts to keep our Site safe and secure;
+     - as part of our efforts to keep our Site safe and secure;
 
-  - to use information you provide to investigate any complaints
+     - to use information you provide to investigate any complaints
     received from you or from others, about our Site or our products or
     services;
 
-  - to address any interest you or your team show in our tech or any
+     - to address any interest you or your team show in our tech or any
     collaboration with us;
 
-  - to improve our tech;
+     - to improve our tech;
 
-  - to assess your eligibility for the particular role you applied for;
+     - to assess your eligibility for the particular role you applied for;
 
-  - to assess your eligibility for any role that we might have
+     - to assess your eligibility for any role that we might have
     available;
 
-  - to schedule, arrange and administer events and meetups in which you
+     - to schedule, arrange and administer events and meetups in which you
     have expressed an interest (including creating an attendance record
     for the event and sending anonymized data to the venue including
     attendees, dietary requirements and accessibility requirements);
 
-  - to use data in connection with legal claims, compliance, regulatory
+     - to use data in connection with legal claims, compliance, regulatory
     and investigative purposes as necessary (including disclosure of
     such information in connection with legal process or litigation);
     and
 
-  - Information we receive from other sources: We will combine this
+      - Information we receive from other sources: We will combine this
     information with information you give to us and information we
     collect about you. We will use this information and the combined
     information for the purposes set out above (depending on the types
     of information we receive).
 
-<!-- end list -->
-
 2)  Where you give us consent:
 
-<!-- end list -->
-
-  - we or our carefully selected partners will send you direct marketing
+     - we or our carefully selected partners will send you direct marketing
     in relation to our relevant products and services, or other products
     and services provided by us, our affiliates and carefully selected
     partners. However, we will only provide you with marketing related
@@ -133,20 +128,16 @@ on the following legal bases:
     in to receive those communications and having provided the
     opportunity for you to opt out at any time;
 
-  - we place cookies and use similar technologies in accordance with our
+      - we place cookies and use similar technologies in accordance with our
     Cookies Policy and the information provided to you when those
     technologies are used;
 
-  - on other occasions where we ask you for consent. We will use the
+    - on other occasions where we ask you for consent. We will use the
     data for the purpose which we explain at that time.
-
-<!-- end list -->
 
 3)  For purposes which are required by law:
 
-<!-- end list -->
-
-  - In response to requests by government or law enforcement authorities
+    - In response to requests by government or law enforcement authorities
     conducting an investigation.
 
 ## Relying on our legitimate interests
@@ -179,32 +170,26 @@ We will share your personal information with:
 1)  Any member of our group, which means our subsidiaries, our ultimate
     holding company and its subsidiaries for:
 
-<!-- end list -->
+     - website maintenance and security; and
 
-  - website maintenance and security; and
-
-  - recruitment and hiring.
-
-<!-- end list -->
+     - recruitment and hiring.
 
 2)  Selected third parties including but not limited to:
 
-<!-- end list -->
-
-  - business partners and sub-contractors for the performance of any
+     - business partners and sub-contractors for the performance of any
     contract we enter into with them or you;
 
-  - our newsletter service provider for the purposes of providing you
+     - our newsletter service provider for the purposes of providing you
     with our newsletter;
 
-  - event organization service providers for the purposes of scheduling
+     - event organization service providers for the purposes of scheduling
     and arranging events and meetups in which you have expressed an
     interest;
 
-  - our applicant tracking system service provider for the purposes of
+     - our applicant tracking system service provider for the purposes of
     assessing your application for a role at us;
 
-  - third party developers for and/or providers of website hosting and
+     - third party developers for and/or providers of website hosting and
     maintenance.
 
 ## We will also disclose your personal information to third parties:
